@@ -5216,5 +5216,69 @@
     "title_fingerprint": [
       "turbotap"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "segment": "Deep Tech",
+    "source_title": "[WOWTALE Global Weekly #6] Nvidia's CEO Is Back, CrowdStrike Buys Zscaler for $43.9B, and Agent Valuations Keep Climbing - Wowtale",
+    "source_url": "https://en.wowtale.net/2026/11/29/236190/",
+    "title_fingerprint": [
+      "acquire",
+      "agent",
+      "back",
+      "ceo",
+      "climbing",
+      "crowd",
+      "global",
+      "keep",
+      "nvidia",
+      "strike",
+      "valuations",
+      "weekly",
+      "wowtale",
+      "zscaler"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "segment": "SaaS (B2B)",
+    "source_title": "The AA Expands Zscaler Partnership to Strengthen Data Security and Secure Enterprise AI Adoption - Cybersecurity Insiders",
+    "source_url": "https://www.cybersecurity-insiders.com/the-aa-expands-zscaler-partnership-to-strengthen-data-security-and-secure-enterprise-ai-adoption/",
+    "title_fingerprint": [
+      "adoption",
+      "data",
+      "enterprise",
+      "expands",
+      "partnership",
+      "secure",
+      "security",
+      "strengthen",
+      "zscaler"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+    "source_url": "https://nuv1.com/",
+    "title_fingerprint": [
+      "animated",
+      "board",
+      "character",
+      "esp32",
+      "nuv1",
+      "real",
+      "time"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+    "source_url": "https://github.com/webbrain-one/webbrain",
+    "title_fingerprint": [
+      "brain",
+      "web"
+    ]
   }
 ]
