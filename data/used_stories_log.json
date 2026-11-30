@@ -5280,5 +5280,63 @@
       "brain",
       "web"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: PocketRL \u2013 Train a 7B LLM with RL on one RTX 5090 for $4.71",
+    "source_url": "https://github.com/dualverse-ai/pocketrl",
+    "title_fingerprint": [
+      "pocket"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "segment": "SaaS (B2B)",
+    "source_title": "Hardshell Raises $5M Seed Round to Secure the Data Layer of Enterprise AI - EIN Presswire",
+    "source_url": "https://www.einpresswire.com/article/959402232/hardshell-raises-5m-seed-round-to-secure-the-data-layer-of-enterprise-ai",
+    "title_fingerprint": [
+      "data",
+      "enterprise",
+      "hardshell",
+      "layer",
+      "raise",
+      "round",
+      "secure",
+      "seed"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: SoundEtch, an open source podcast/media editor for the desktop browser",
+    "source_url": "https://soundetch.org",
+    "title_fingerprint": [
+      "browser",
+      "desktop",
+      "editor",
+      "etch",
+      "media",
+      "open",
+      "podcast",
+      "sound",
+      "source"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Xiaomi Open-Sources 4B Multimodal Model Supporting HyperOS Feature - www.tokenpost.com",
+    "source_url": "https://www.tokenpost.com/news/technology/64987",
+    "title_fingerprint": [
+      "feature",
+      "hyper",
+      "model",
+      "multimodal",
+      "open",
+      "sources",
+      "supporting",
+      "xiaomi"
+    ]
   }
 ]
