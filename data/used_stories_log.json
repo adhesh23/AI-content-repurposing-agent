@@ -5338,5 +5338,59 @@
       "supporting",
       "xiaomi"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "segment": "Deep Tech",
+    "source_title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "source_url": "https://www.aboutamazon.com/amazon-ergo",
+    "title_fingerprint": [
+      "cost",
+      "effective",
+      "fast",
+      "model",
+      "open",
+      "weights"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "segment": "SaaS (B2B)",
+    "source_title": "Akamai launches agent security for enterprise AI tools - SecurityBrief New Zealand",
+    "source_url": "https://securitybrief.co.nz/story/akamai-launches-agent-security-for-enterprise-ai-tools",
+    "title_fingerprint": [
+      "agent",
+      "akamai",
+      "enterprise",
+      "launch",
+      "security",
+      "tools"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: Velorn \u2013 Open-source video editor with AI generation built in",
+    "source_url": "https://github.com/VelornLabs/velorn",
+    "title_fingerprint": [
+      "velorn"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "AWS launches Greenlight to check AI agents against business rules with math - MLQ.ai",
+    "source_url": "https://mlq.ai/news/aws-launches-greenlight-to-check-ai-agents-against-business-rules-with-math/",
+    "title_fingerprint": [
+      "against",
+      "agents",
+      "aws",
+      "business",
+      "check",
+      "greenlight",
+      "launch",
+      "math",
+      "rules"
+    ]
   }
 ]
