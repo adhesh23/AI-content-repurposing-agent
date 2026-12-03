@@ -5392,5 +5392,55 @@
       "math",
       "rules"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Ippon \u2013 run decision models on Mac GPUs and Neural Accelerators",
+    "source_url": "https://github.com/sqwishai/ippon/",
+    "title_fingerprint": [
+      "ippon"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "segment": "SaaS (B2B)",
+    "source_title": "Show HN: Pump Up \u2013 Build agentic workflows to grow your startup",
+    "source_url": "https://pumpup.com",
+    "title_fingerprint": [
+      "pump"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "segment": "SaaS (D2C)",
+    "source_title": "EXCLUSIVE: Sones raises \u20ac920.6k and launches multiplayer personal AI agent that acts on users\u2019 behalf - EU-Startups",
+    "source_url": "https://www.eu-startups.com/2026/12/exclusive-londons-sones-raises-e920-6k-and-launches-multiplayer-personal-ai-agent-that-acts-on-users-behalf/",
+    "title_fingerprint": [
+      "acts",
+      "agent",
+      "behalf",
+      "launch",
+      "multiplayer",
+      "personal",
+      "raise",
+      "sones",
+      "users"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "AWS launches context graph to help AI agents on data - IT Brief Australia",
+    "source_url": "https://itbrief.com.au/story/aws-launches-context-graph-to-help-ai-agents-on-data",
+    "title_fingerprint": [
+      "agents",
+      "aws",
+      "context",
+      "data",
+      "graph",
+      "help",
+      "launch"
+    ]
   }
 ]
