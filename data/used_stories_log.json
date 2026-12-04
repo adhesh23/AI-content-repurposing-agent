@@ -5442,5 +5442,51 @@
       "help",
       "launch"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "segment": "Deep Tech",
+    "source_title": "Nokia Partners with Neysa to Scale AI Infrastructure in India, Deploys AMD MI350X GPU Cluster in Mumbai - Convergence Now",
+    "source_url": "https://www.convergence-now.com/enterprise/nokia-partners-with-neysa-to-scale-ai-infrastructure-in-india-deploys-amd-mi350x-gpu-cluster-in-mumbai/",
+    "title_fingerprint": [
+      "amd",
+      "cluster",
+      "deploys",
+      "gpu",
+      "india",
+      "infrastructure",
+      "mi350x",
+      "mumbai",
+      "neysa",
+      "nokia",
+      "partners",
+      "scale"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "segment": "SaaS (B2B)",
+    "source_title": "Show HN: Regentis \u2013 A self-learning process mining model",
+    "source_url": "https://regentis.ai/",
+    "title_fingerprint": [
+      "regentis"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "title_fingerprint": [
+      "experts",
+      "max",
+      "mini",
+      "mixture",
+      "model",
+      "multimodal",
+      "natively",
+      "open",
+      "weight"
+    ]
   }
 ]
