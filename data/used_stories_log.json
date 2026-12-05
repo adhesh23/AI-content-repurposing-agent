@@ -5488,5 +5488,63 @@
       "open",
       "weight"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "source_url": "https://offlaneai.com/",
+    "title_fingerprint": [
+      "browser",
+      "gpu",
+      "run",
+      "tools",
+      "uploads",
+      "via",
+      "web"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "segment": "SaaS (B2B)",
+    "source_title": "3M Expands AWS Partnership to Accelerate Enterprise AI Transformation - digital terminal",
+    "source_url": "https://digitalterminal.in/enterprise/3m-expands-aws-partnership-to-accelerate-enterprise-ai-transformation",
+    "title_fingerprint": [
+      "accelerate",
+      "aws",
+      "enterprise",
+      "expands",
+      "partnership",
+      "transformation"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+    "source_url": "https://gitvolt.com/",
+    "title_fingerprint": [
+      "git",
+      "gpui",
+      "improvements",
+      "massive",
+      "performance",
+      "rewritten",
+      "using",
+      "volt"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "AI-Powered Packaging Assistants: IPG Launches a Conversational Voice Agent - Trend Hunter",
+    "source_url": "https://www.trendhunter.com/trends/ai-powered-packaging-assistants",
+    "title_fingerprint": [
+      "agent",
+      "conversational",
+      "ipg",
+      "launch",
+      "voice"
+    ]
   }
 ]
