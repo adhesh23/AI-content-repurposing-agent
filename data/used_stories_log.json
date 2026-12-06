@@ -5546,5 +5546,61 @@
       "launch",
       "voice"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "segment": "Deep Tech",
+    "source_title": "GoMining Launches AI Compute Service With 64 NVIDIA B200 GPUs - TradingView",
+    "source_url": "https://www.tradingview.com/news/tradingview:28387aa88308c:0-gomining-launches-ai-compute-service-with-64-nvidia-b200-gpus/",
+    "title_fingerprint": [
+      "b200",
+      "compute",
+      "gpus",
+      "launch",
+      "mining",
+      "nvidia",
+      "service"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "segment": "SaaS (B2B)",
+    "source_title": "NinjaTech AI Launches Enterprise AI Workforce Platform Using Open-Weight Models - HPCwire",
+    "source_url": "https://www.hpcwire.com/bigdatawire/this-just-in/ninjatech-ai-launches-enterprise-ai-workforce-platform-using-open-weight-models/",
+    "title_fingerprint": [
+      "enterprise",
+      "launch",
+      "models",
+      "ninja",
+      "open",
+      "platform",
+      "using",
+      "weight",
+      "workforce"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: Weft \u2013 A Harness for Creating",
+    "source_url": "https://weft.zip",
+    "title_fingerprint": [
+      "weft"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+    "source_url": "https://github.com/allenjoseph05/pithio",
+    "title_fingerprint": [
+      "better",
+      "context",
+      "fewer",
+      "information",
+      "loss",
+      "silent",
+      "tokens"
+    ]
   }
 ]
