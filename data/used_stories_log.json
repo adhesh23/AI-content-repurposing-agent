@@ -5602,5 +5602,54 @@
       "silent",
       "tokens"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Photon \u2013 a tiny open-weights model that flags log anomalies on a CPU",
+    "source_url": "https://superlog.sh/blog/introducing-photon",
+    "title_fingerprint": [
+      "photon"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "segment": "SaaS (B2B)",
+    "source_title": "Opal Security Launches Runtime Agent Steering to Safely Enable Enterprise AI Agents - Business Wire",
+    "source_url": "https://www.businesswire.com/news/home/20261207706026/en/Opal-Security-Launches-Runtime-Agent-Steering-to-Safely-Enable-Enterprise-AI-Agents",
+    "title_fingerprint": [
+      "agent",
+      "agents",
+      "enable",
+      "enterprise",
+      "launch",
+      "opal",
+      "runtime",
+      "safely",
+      "security",
+      "steering"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: Checkmate Detective \u2013 A daily chess murder mystery puzzle",
+    "source_url": "https://checkmatedetective.com/",
+    "title_fingerprint": [
+      "checkmate",
+      "detective"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Multimodal AI Agents Market to Reach US$523.7 Billion by 2035 as - openPR.com",
+    "source_url": "https://www.openpr.com/news/4709115/multimodal-ai-agents-market-to-reach-us-523-7-billion-by-2035-as",
+    "title_fingerprint": [
+      "agents",
+      "market",
+      "multimodal",
+      "reach"
+    ]
   }
 ]
