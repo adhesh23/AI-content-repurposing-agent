@@ -5651,5 +5651,56 @@
       "multimodal",
       "reach"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "segment": "Deep Tech",
+    "source_title": "Vidu S3 \u2013 Open-weights real-time talking avatars and live video editing",
+    "source_url": "https://github.com/shengshu-ai/Vidu-S3",
+    "title_fingerprint": [
+      "vidu"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "segment": "SaaS (B2B)",
+    "source_title": "Kora Security Raises $20M to Build Enterprise AI Security Agents - Ventureburn",
+    "source_url": "https://ventureburn.com/kora-security-raises-20m-enterprise-ai-security-agents/",
+    "title_fingerprint": [
+      "agents",
+      "build",
+      "enterprise",
+      "kora",
+      "raise",
+      "security"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: HK resellers are offering Claude/Codex offers 90% off",
+    "source_url": "https://news.ycombinator.com/item?id=50793782",
+    "title_fingerprint": [
+      "claude",
+      "codex",
+      "off",
+      "offering",
+      "offers",
+      "resellers"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Immuta launches Autonomous Authorization to govern AI agents - TechTarget",
+    "source_url": "https://www.techtarget.com/news/immuta-launches-autonomous-authorization-to-govern-ai-agents/876645/",
+    "title_fingerprint": [
+      "agents",
+      "authorization",
+      "autonomous",
+      "govern",
+      "immuta",
+      "launch"
+    ]
   }
 ]
