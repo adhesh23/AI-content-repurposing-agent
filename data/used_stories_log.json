@@ -5702,5 +5702,65 @@
       "immuta",
       "launch"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "segment": "Deep Tech",
+    "source_title": "ECOBLOX and Kerno Announce Strategic Partnership to Advance AI Data Center Infrastructure in the UAE - EIN News",
+    "source_url": "https://www.einnews.com/pr_news/961390323/ecoblox-and-kerno-announce-strategic-partnership-to-advance-ai-data-center-infrastructure-in-the-uae",
+    "title_fingerprint": [
+      "advance",
+      "announce",
+      "center",
+      "data",
+      "ecoblox",
+      "infrastructure",
+      "kerno",
+      "partnership",
+      "strategic",
+      "uae"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "segment": "SaaS (B2B)",
+    "source_title": "Corvic AI and IndyKite Announce Partnership to Advance Enterprise AI Agent Intelligence and Governance - EIN Presswire",
+    "source_url": "https://www.einpresswire.com/article/961440958/corvic-ai-and-indykite-announce-partnership-to-advance-enterprise-ai-agent-intelligence-and-governance",
+    "title_fingerprint": [
+      "advance",
+      "agent",
+      "announce",
+      "corvic",
+      "enterprise",
+      "governance",
+      "indy",
+      "intelligence",
+      "kite",
+      "partnership"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "segment": "SaaS (D2C)",
+    "source_title": "Nori launches family AI agent as subscription product - Traders Union",
+    "source_url": "https://tradersunion.com/news/business-wealth/show/4616342-nori-family-ai-agent-subscription/",
+    "title_fingerprint": [
+      "agent",
+      "family",
+      "launch",
+      "nori",
+      "product",
+      "subscription"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Show HN: Partite Mesh \u2013 a managed agent platform written in Go",
+    "source_url": "https://github.com/partite-ai/mesh",
+    "title_fingerprint": [
+      "mesh",
+      "partite"
+    ]
   }
 ]
