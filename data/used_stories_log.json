@@ -5762,5 +5762,73 @@
       "mesh",
       "partite"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "segment": "Deep Tech",
+    "source_title": "Cooler Master & Aleria Announce Strategic Partnership for Data Center Cooling Infrastructure - Business Wire",
+    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHhfSkdreEFjYWdna3RYOXBRNFFCYTY1OF9VTmNkY0ZFc0dFSjV6bWtJMWtLZXdrejA3UTl5VTBPU3BIMVZGdjlxd3h4UVVSQmROMkhyak81Q25udE9ya3FrM1BnQWtoYXE0Yk9RT1pjVmVxZkotR2tJSzE0Z3VxNFBwODJZNlduOEUyZFRpUWtDWG9yTkJWNjZxaTNJdk1pZE1tbTlZQ3d4SEdPaGIzZnpjQkI4SlFSTHBPTGU1cWxQSjZKb0tBSFJiV2tkdGE4VXROMl8xbjA2el9VRmJZOQ?oc=5",
+    "title_fingerprint": [
+      "aleria",
+      "announce",
+      "center",
+      "cooler",
+      "cooling",
+      "data",
+      "infrastructure",
+      "master",
+      "partnership",
+      "strategic"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "segment": "SaaS (B2B)",
+    "source_title": "Runlayer Raises $90M Series B to Scale Enterprise AI Agent Governance - Unite.AI",
+    "source_url": "https://www.unite.ai/runlayer-raises-90m-series-b-to-scale-enterprise-ai-agent-governance/",
+    "title_fingerprint": [
+      "agent",
+      "enterprise",
+      "governance",
+      "raise",
+      "runlayer",
+      "scale",
+      "series"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "segment": "SaaS (D2C)",
+    "source_title": "Meta Muse and personal AI Agents raise data control concerns for businesses - Lehigh Valley Business",
+    "source_url": "https://lvb.com/meta-muse-personal-ai-agents-data-control-businesses/",
+    "title_fingerprint": [
+      "agents",
+      "businesses",
+      "concerns",
+      "control",
+      "data",
+      "meta",
+      "muse",
+      "personal",
+      "raise"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Triton Launches TAP Agentic, Enabling Podcasters To Sell Ad Campaigns To Buyers\u2019 AI Agents. - https://www.podcastnewsdaily.com/",
+    "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZzRrTnF5bE92Mm0tTGtFT2hJdjlHNWd3aGN0VmtsNzB2VjlvbDJfeE5PTFU0ZExEbXd3V3pQb2xxRWJnVkZBNGIxcThQZ3o5V1JkMmE3TV9ZdmtReFhNREtZdjdQLUNjYXl3eXdqSkdYb3hrLW9JVzhtTVhfMmhNb2lMdTNFcEtnREkzUkIzcl9VNXA0MkFuNlliR2ZQQ2lQWDZhaGZmS3J2Rzk3am5zSVUwSGlnYVY5OWFTT1R4ZG5uWmszN0M4OGJWdWh2QkNNZ1JtdzdiQlFBVFpYOWRiRlVvVzA2d2JkWnY2aVJhSUg3UmVsaGdYaHRYVU94U2YtZURvMDA2WQ?oc=5",
+    "title_fingerprint": [
+      "agentic",
+      "agents",
+      "buyers",
+      "campaigns",
+      "enabling",
+      "launch",
+      "podcasters",
+      "sell",
+      "tap",
+      "triton"
+    ]
   }
 ]
