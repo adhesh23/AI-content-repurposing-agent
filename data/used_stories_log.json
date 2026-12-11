@@ -5830,5 +5830,72 @@
       "tap",
       "triton"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "segment": "Deep Tech",
+    "source_title": "Bipartisan bill for putting KYC for open-weights models",
+    "source_url": "https://twitter.com/Conner_Brown/status/2130777672460505514",
+    "title_fingerprint": [
+      "bill",
+      "bipartisan",
+      "kyc",
+      "models",
+      "open",
+      "putting",
+      "weights"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "segment": "SaaS (B2B)",
+    "source_title": "Salesforce (CRM) Unveiled Geminiforce For AI Workflows Across Enterprise Apps - Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/salesforce-crm-unveiled-geminiforce-ai-221249261.html",
+    "title_fingerprint": [
+      "across",
+      "apps",
+      "crm",
+      "enterprise",
+      "geminiforce",
+      "salesforce",
+      "unveil",
+      "workflows"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "segment": "SaaS (D2C)",
+    "source_title": "Google Advances Dual-Track AI Agent Strategy: Personal AI Ultra Integrates Third-Party Tools, While Enterprise Gemini Agent Introduces Dedicated Sub-Agents - mashdigi.com",
+    "source_url": "https://mashdigi.com/intl/en/google-ai-ultra-gemini-agent-ai-tools/",
+    "title_fingerprint": [
+      "agent",
+      "agents",
+      "dedicated",
+      "enterprise",
+      "gemini",
+      "integrates",
+      "introduces",
+      "party",
+      "personal",
+      "sub",
+      "third",
+      "tools",
+      "ultra",
+      "while"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Databricks launches specialized Financial Services AI agents - Blocks & Files",
+    "source_url": "https://www.blocksandfiles.com/ai-ml/2026/12/11/databricks-launches-specialized-financial-services-ai-agents/5316161",
+    "title_fingerprint": [
+      "agents",
+      "databricks",
+      "financial",
+      "launch",
+      "services",
+      "specialized"
+    ]
   }
 ]
