@@ -5897,5 +5897,69 @@
       "services",
       "specialized"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
+    "source_url": "https://github.com/abird-ai/zerogravity",
+    "title_fingerprint": [
+      "agents",
+      "can",
+      "inference",
+      "live",
+      "program",
+      "rust",
+      "stack",
+      "your"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "segment": "SaaS (B2B)",
+    "source_title": "Runlayer Secures $90M Series B for Enterprise AI Governance Platform - HPCwire",
+    "source_url": "https://www.hpcwire.com/aiwire/2026/12/10/runlayer-secures-90m-series-b-for-enterprise-ai-governance-platform/",
+    "title_fingerprint": [
+      "enterprise",
+      "governance",
+      "platform",
+      "runlayer",
+      "secures",
+      "series"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "segment": "SaaS (D2C)",
+    "source_title": "Maverick Brands Launches Maverick AI, the First Demand Engine for Consumer Brands, Poised to Scale in 2027 - El Paso Times",
+    "source_url": "https://www.elpasotimes.com/press-release/story/238674/maverick-brands-launches-maverick-ai-the-first-demand-engine-for-consumer-brands-poised-to-scale-in-2027/",
+    "title_fingerprint": [
+      "brands",
+      "demand",
+      "engine",
+      "first",
+      "launch",
+      "maverick",
+      "poised",
+      "scale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Instinct Launches Its Own App as WhatsApp Shuts Out Rival AI Agents - \u0623\u0631\u0627\u062c\u064a\u0643 - Arageek",
+    "source_url": "https://www.arageek.com/en/instinct-launches-its-own-app-as-whatsapp-shuts-out-rival-ai-agents",
+    "title_fingerprint": [
+      "agents",
+      "app",
+      "instinct",
+      "its",
+      "launch",
+      "out",
+      "own",
+      "rival",
+      "shuts",
+      "whats"
+    ]
   }
 ]
