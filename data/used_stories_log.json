@@ -5961,5 +5961,77 @@
       "shuts",
       "whats"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Agent-hardware \u2013 Virtual peripherals for AI agents",
+    "source_url": "https://github.com/gkurt/agent-hardware",
+    "title_fingerprint": [
+      "agent",
+      "hardware"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "segment": "SaaS (B2B)",
+    "source_title": "Huawei Cloud rolls out enterprise AI products at GITEX Global 2026 - Arab News",
+    "source_url": "https://www.arabnews.com/corporate-and-sponsored-content/huawei-cloud-rolls-out-enterprise-ai-products-at-gitex-global-2026-3016302",
+    "title_fingerprint": [
+      "cloud",
+      "enterprise",
+      "gitex",
+      "global",
+      "huawei",
+      "out",
+      "products",
+      "rolls"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "segment": "SaaS (D2C)",
+    "source_title": "GPT-6.3 Astra Is Tipped To Land Today With A New \u2018Persistent\u2019 Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device [Update: Launched] - Wccftech",
+    "source_url": "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/",
+    "title_fingerprint": [
+      "agents",
+      "astra",
+      "china",
+      "codex",
+      "device",
+      "done",
+      "gpt",
+      "its",
+      "job",
+      "keeps",
+      "land",
+      "launch",
+      "mode",
+      "new",
+      "open",
+      "persistent",
+      "tipped",
+      "today",
+      "turns",
+      "until",
+      "update",
+      "working"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+    "source_url": "https://workpiece.dev/blog/three-machines-in-an-evening",
+    "title_fingerprint": [
+      "agents",
+      "assembly",
+      "cad",
+      "generates",
+      "instruction",
+      "open",
+      "source",
+      "videos"
+    ]
   }
 ]
