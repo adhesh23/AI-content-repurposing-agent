@@ -6033,5 +6033,61 @@
       "source",
       "videos"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "segment": "Deep Tech",
+    "source_title": "Larsen & Toubro Announces NVIDIA's \u20b9218.60 Crore LTN Compute Stake - Multibagg AI",
+    "source_url": "https://www.multibagg.ai/market-pulse/articles/nvidia-ltn-compute-stake-allotment",
+    "title_fingerprint": [
+      "announces",
+      "compute",
+      "crore",
+      "larsen",
+      "ltn",
+      "nvidia",
+      "stake",
+      "toubro"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "segment": "SaaS (B2B)",
+    "source_title": "LiteLLM raises $24.7 million to expand its enterprise AI platform - Help Net Security",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+    "title_fingerprint": [
+      "enterprise",
+      "expand",
+      "its",
+      "lite",
+      "llm",
+      "platform",
+      "raise"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: LedaChat \u2013 Open-source ManyChat alt with MCP",
+    "source_url": "https://www.ledachat.com",
+    "title_fingerprint": [
+      "chat",
+      "leda"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Google Launches Gemini AI Agents to Take on Meta and OpenAI - \u5bcc\u9014\u725b\u725b",
+    "source_url": "https://news.futunn.com/en/post/1007322509/google-launches-gemini-ai-agents-to-take-on-meta-and",
+    "title_fingerprint": [
+      "agents",
+      "gemini",
+      "google",
+      "launch",
+      "meta",
+      "open",
+      "take"
+    ]
   }
 ]
