@@ -6089,5 +6089,64 @@
       "open",
       "take"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "Deep Tech",
+    "source_title": "TAO Synergies Launches the AskLinus Virtual Data Center: A Complete AI Infrastructure Solution Without the Need for New Data Center Construction - TradingView",
+    "source_url": "https://www.tradingview.com/news/prnewswire:5c000048d89e3:0-tao-synergies-launches-the-asklinus-virtual-data-center-a-complete-ai-infrastructure-solution-without-the-need-for-new-data-center-construction/",
+    "title_fingerprint": [
+      "center",
+      "complete",
+      "construction",
+      "data",
+      "infrastructure",
+      "need",
+      "new",
+      "solution",
+      "without"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "SaaS (B2B)",
+    "source_title": "Google Cloud, Salesforce launch Geminiforce for enterprise AI workflows - ET Edge Insights",
+    "source_url": "https://etedge-insights.com/trending/google-cloud-salesforce-launch-geminiforce-for-enterprise-ai-workflows/",
+    "title_fingerprint": [
+      "cloud",
+      "enterprise",
+      "geminiforce",
+      "google",
+      "launch",
+      "salesforce",
+      "workflows"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "SaaS (D2C)",
+    "source_title": "OpenAI pushes consumer AI gadget launch to 2027 - TechGig",
+    "source_url": "https://techgig.com/amp/news/industry/openai-pushes-consumer-ai-gadget-launch-to-2027/136743116",
+    "title_fingerprint": [
+      "gadget",
+      "launch",
+      "open",
+      "pushes"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "All Purpose raises $180 million to build coordinated teams of AI agents - Superpower Daily",
+    "source_url": "https://superpowerdaily.com/posts/all-purpose-raises-180-million-to-build-coordinated-teams-of-ai-agents",
+    "title_fingerprint": [
+      "agents",
+      "all",
+      "build",
+      "coordinated",
+      "purpose",
+      "raise",
+      "teams"
+    ]
   }
 ]
