@@ -6148,5 +6148,54 @@
       "raise",
       "teams"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "Deep Tech",
+    "source_title": "Nvidia launches Nemotron 3.5 Decision for rapid agent selection - Techzine Global",
+    "source_url": "https://www.techzine.eu/news/analytics/146613/nvidia-launches-nemotron-3-5-decision-for-rapid-agent-selection/",
+    "title_fingerprint": [
+      "agent",
+      "decision",
+      "launch",
+      "nemotron",
+      "nvidia",
+      "rapid",
+      "selection"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "SaaS (B2B)",
+    "source_title": "Melento Acquires OneCap to Strengthen Enterprise AI and Finance Automation. - CXO Digitalpulse",
+    "source_url": "https://www.cxodigitalpulse.com/melento-acquires-onecap-to-strengthen-enterprise-ai-and-finance-automation/",
+    "title_fingerprint": [
+      "acquire",
+      "automation",
+      "cap",
+      "enterprise",
+      "finance",
+      "melento",
+      "one",
+      "strengthen"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "WitnessAI launches model to spot when people or AI agents break company policy - SiliconANGLE",
+    "source_url": "https://siliconangle.com/2026/12/16/witnessai-launches-model-to-spot-when-people-or-ai-agents-break-company-policy/",
+    "title_fingerprint": [
+      "agents",
+      "break",
+      "company",
+      "launch",
+      "model",
+      "people",
+      "policy",
+      "spot",
+      "when",
+      "witness"
+    ]
   }
 ]
