@@ -6197,5 +6197,53 @@
       "when",
       "witness"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "segment": "Deep Tech",
+    "source_title": "Matilda Quokka 1. An Australian 40B open-weights reasoning model",
+    "source_url": "https://maincode.com/research/matilda-quokka",
+    "title_fingerprint": [
+      "australian",
+      "matilda",
+      "model",
+      "open",
+      "quokka",
+      "reasoning",
+      "weights"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "segment": "SaaS (B2B)",
+    "source_title": "Turk Telekom launches 'Pasban' enterprise AI security platform - Telecompaper",
+    "source_url": "https://www.telecompaper.com/news/turk-telekom-launches-pasban-enterprise-ai-security-platform--1592207",
+    "title_fingerprint": [
+      "enterprise",
+      "launch",
+      "pasban",
+      "platform",
+      "security",
+      "telekom",
+      "turk"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "E2E Networks Launches Blazebox, Fast Isolated Computers for AI Agents, Running in India | EquityBulls - Howl.Link",
+    "source_url": "https://t.co/a996AbmM8d",
+    "title_fingerprint": [
+      "agents",
+      "blazebox",
+      "computers",
+      "e2e",
+      "fast",
+      "india",
+      "isolated",
+      "launch",
+      "networks",
+      "running"
+    ]
   }
 ]
