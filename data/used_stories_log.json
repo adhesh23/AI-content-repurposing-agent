@@ -6245,5 +6245,77 @@
       "networks",
       "running"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "segment": "Deep Tech",
+    "source_title": "Deloitte India Launches NVIDIA-Powered Digital Twin to Advance AI Data Centre Planning and Infrastructure Engineering. - CXO Digitalpulse",
+    "source_url": "https://www.cxodigitalpulse.com/deloitte-india-launches-nvidia-powered-digital-twin-to-advance-ai-data-centre-planning-and-infrastructure-engineering/",
+    "title_fingerprint": [
+      "advance",
+      "centre",
+      "data",
+      "deloitte",
+      "digital",
+      "engineering",
+      "india",
+      "infrastructure",
+      "launch",
+      "nvidia",
+      "planning",
+      "powered",
+      "twin"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "segment": "SaaS (B2B)",
+    "source_title": "DELTIC AI raises tens of millions of yuan for enterprise AI security - Dealroom",
+    "source_url": "https://app.dealroom.co/news/note/deltic-ai-raises-tens-of-millions-of-yuan-for-enterprise-ai-security",
+    "title_fingerprint": [
+      "deltic",
+      "enterprise",
+      "millions",
+      "raise",
+      "security",
+      "tens",
+      "yuan"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "segment": "SaaS (D2C)",
+    "source_title": "Truecaller Set to Acquire TaskGenie, Makers of hiRobin, A Personal AI Agent for Phone Calls - The Tribune",
+    "source_url": "https://www.tribuneindia.com/news/business/truecaller-set-to-acquire-taskgenie-makers-of-hirobin-a-personal-ai-agent-for-phone-calls/amp/?utm=relatedarticles",
+    "title_fingerprint": [
+      "acquire",
+      "agent",
+      "calls",
+      "genie",
+      "makers",
+      "personal",
+      "phone",
+      "robin",
+      "set",
+      "task",
+      "truecaller"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Eligible Launches MCP Server to Accelerate Healthcare API Integrations with AI Agents - FF News",
+    "source_url": "https://ffnews.com/news/from-api-first-to-agent-first-introducing-the-eligible-mcp-server-87517a2c",
+    "title_fingerprint": [
+      "accelerate",
+      "agents",
+      "api",
+      "eligible",
+      "healthcare",
+      "integrations",
+      "launch",
+      "mcp",
+      "server"
+    ]
   }
 ]
