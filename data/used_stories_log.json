@@ -6317,5 +6317,77 @@
       "mcp",
       "server"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "segment": "Deep Tech",
+    "source_title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres - The Economic Times",
+    "source_url": "https://m.economictimes.com/ai/ai-insights/deloitte-india-launches-nvidia-powered-digital-twin-for-ai-data-centre-planning-and-operations/articleshow/136872489.cms",
+    "title_fingerprint": [
+      "centres",
+      "data",
+      "deloitte",
+      "digital",
+      "help",
+      "india",
+      "launch",
+      "nvidia",
+      "operate",
+      "plan",
+      "powered",
+      "twin"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "segment": "SaaS (B2B)",
+    "source_title": "Arcfra Releases Neutree 1.3 to Advance Enterprise AI Governance, Inference Performance and Availability - StorageNewsletter",
+    "source_url": "https://www.storagenewsletter.com/2026/12/18/arcfra-releases-neutree-1-3-to-advance-enterprise-ai-governance-inference-performance-and-availability/",
+    "title_fingerprint": [
+      "advance",
+      "arcfra",
+      "availability",
+      "enterprise",
+      "governance",
+      "inference",
+      "neutree",
+      "performance",
+      "releases"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "segment": "SaaS (D2C)",
+    "source_title": "Truecaller to acquire hiRobin creator TaskGenie, expanding into agentic AI voice assistants - ET BrandEquity",
+    "source_url": "https://brandequity.economictimes.indiatimes.com/amp/news/digital/truecaller-to-acquire-hirobin-creator-taskgenie-expanding-into-agentic-ai-voice-assistants/136871544",
+    "title_fingerprint": [
+      "acquire",
+      "agentic",
+      "assistants",
+      "creator",
+      "expanding",
+      "genie",
+      "into",
+      "robin",
+      "task",
+      "truecaller",
+      "voice"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Ink Build launches free, open-source CAD for AI agents - Dealroom",
+    "source_url": "https://app.dealroom.co/news/note/ink-build-launches-free-open-source-cad-for-ai-agents",
+    "title_fingerprint": [
+      "agents",
+      "build",
+      "cad",
+      "free",
+      "ink",
+      "launch",
+      "open",
+      "source"
+    ]
   }
 ]
