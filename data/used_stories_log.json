@@ -6389,5 +6389,65 @@
       "open",
       "source"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "segment": "Deep Tech",
+    "source_title": "Tell HN: Experiment in untokenized models \u2013. looking for volunteers",
+    "source_url": "https://news.ycombinator.com/item?id=50971546",
+    "title_fingerprint": [
+      "experiment",
+      "looking",
+      "models",
+      "untokenized",
+      "volunteers"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "segment": "SaaS (B2B)",
+    "source_title": "Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push - Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-unveils-100-090717915.html",
+    "title_fingerprint": [
+      "ant",
+      "anthropic",
+      "biology",
+      "broader",
+      "enterprise",
+      "grants",
+      "pbc",
+      "push",
+      "unveil"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+    "source_url": "https://github.com/odtboun/app-harness",
+    "title_fingerprint": [
+      "agent",
+      "app",
+      "back",
+      "ends",
+      "harness",
+      "mobile",
+      "open",
+      "source"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+    "source_url": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+    "title_fingerprint": [
+      "agents",
+      "deterministic",
+      "guard",
+      "npm",
+      "package",
+      "shipping"
+    ]
   }
 ]
