@@ -6449,5 +6449,73 @@
       "package",
       "shipping"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "segment": "Deep Tech",
+    "source_title": "20m users and 70\u201380% open-weight share: Hugging Face CEO Cl\u00e9ment Delangue on Nvidia's ~$13bn deal and defending open-source AI - Dealroom",
+    "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ241WVR2cHVCV2x3MnN5dVVDNFQxX0NmVDQ5cmdWd0VKTk1mY0xxTkZRQkExTlUwMVFmbHd1YjQ3TkNLQWFKSTVlWDBlMkEyN2pXMC12SkZFdnJmSGdBbUxWVWZsR3A1NXM0YU95ZUVBSUpMRWJ3RzIzOExIdzJCVC02YWt6S2wteGJ5Sm5aUXlRdjZ0R0FiLVVRZ05yZ3pUc0lOU0E5by12XzlUemtiaHE3Sy1qeUNjVVdkbjdkWURGMzFkUmhzaHhDR1Y5QzgxeHpQa0JlZUYxdzItU3loQWNRNlVoWjM3bXdFRw?oc=5",
+    "title_fingerprint": [
+      "13bn",
+      "ceo",
+      "deal",
+      "defending",
+      "delangue",
+      "face",
+      "hugging",
+      "ment",
+      "nvidia",
+      "open",
+      "share",
+      "source",
+      "users",
+      "weight"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "segment": "SaaS (B2B)",
+    "source_title": "IndiGo's VC subsidiary invests in NuPlay AI to strengthen airline operations - ET Enterprise AI",
+    "source_url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/indigos-vc-subsidiary-invests-in-nuplay-ai-to-strengthen-airline-operations/136918067",
+    "title_fingerprint": [
+      "airline",
+      "indi",
+      "invests",
+      "operations",
+      "play",
+      "strengthen",
+      "subsidiary"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "segment": "SaaS (D2C)",
+    "source_title": "Dalpha raises KRW47B to develop consumer-behavior AI - TNGlobal",
+    "source_url": "https://technode.global/2026/12/21/dalpha-krw47b-series-a-consumer-behavior-ai/",
+    "title_fingerprint": [
+      "behavior",
+      "dalpha",
+      "develop",
+      "krw47b",
+      "raise"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "IndiGo Ventures Invests in NuPlay AI to Accelerate Agentic AI Adoption Across Airline Operations. - CXO Digitalpulse",
+    "source_url": "https://www.cxodigitalpulse.com/indigo-ventures-invests-in-nuplay-ai-to-accelerate-agentic-ai-adoption-across-airline-operations/",
+    "title_fingerprint": [
+      "accelerate",
+      "across",
+      "adoption",
+      "agentic",
+      "airline",
+      "indi",
+      "invests",
+      "operations",
+      "play",
+      "ventures"
+    ]
   }
 ]
