@@ -6517,5 +6517,70 @@
       "play",
       "ventures"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "segment": "Deep Tech",
+    "source_title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract - The Manila Times",
+    "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUUN5RnlhcnVtZ2w5Q2ZXaUhfYTVrRlhXTzcwbTRMWHFMaGxXOWd3TkRleXhfXzk1cG1MOXRucndCMmU3UW5CWWFXczJwTWI0RFRWQlRwTGVHOV9MdF9jX212RFZtZW5BVWFyVmpQTEgtM0FKbnZpRUxIX1l4dy1UWXJaMHdnbzh0VlFIaEkxV0RZQUtXQnROQ2VpZlNJeFRMc2xEWnhnRU4tbkFIMUNLbGUxUVJuQ3YwQUtKbzBfZWNIRFJXX2Fnd2pnbFo4SE41S2Jvb3prOGtyQUplMlo1MERET1IxaGNtTzNGRV8zX19uY1N0Zi0zbjRQOA?oc=5",
+    "title_fingerprint": [
+      "b300",
+      "cluster",
+      "contract",
+      "establish",
+      "exascale",
+      "model",
+      "nvidia",
+      "owned",
+      "partner",
+      "sunon"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "segment": "SaaS (B2B)",
+    "source_title": "GoTrust launches AI security solution to help enterprises manage AI risks - ET Enterprise AI",
+    "source_url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/gotrust-launches-ai-security-solution-to-help-enterprises-manage-ai-risks/136948551",
+    "title_fingerprint": [
+      "enterprises",
+      "help",
+      "launch",
+      "manage",
+      "risks",
+      "security",
+      "solution",
+      "trust"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "segment": "SaaS (D2C)",
+    "source_title": "Personal AI Agent 'Pickle' Secures $73 Million Series A\u2026 MAU Tops 1 Million in Two Months - BigGo Finance",
+    "source_url": "https://finance.biggo.com/news/05a9a67a-c6e1-406b-a13f-a8276e520fe0",
+    "title_fingerprint": [
+      "agent",
+      "mau",
+      "months",
+      "personal",
+      "pickle",
+      "secures",
+      "series",
+      "tops",
+      "two"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Amazon Teams Up with AI Personal Assistant Startup Instinct",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "title_fingerprint": [
+      "amazon",
+      "assistant",
+      "instinct",
+      "personal",
+      "startup",
+      "teams"
+    ]
   }
 ]
