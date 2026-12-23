@@ -6582,5 +6582,70 @@
       "startup",
       "teams"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "segment": "Deep Tech",
+    "source_title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "source_url": "https://news.ycombinator.com/item?id=51020354",
+    "title_fingerprint": [
+      "dystopia",
+      "guardrails",
+      "lead",
+      "safety",
+      "ultimately",
+      "will"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "segment": "SaaS (B2B)",
+    "source_title": "Arctic Wolf to acquire RAD Security to bolster enterprise AI protection - IT Pro",
+    "source_url": "https://www.itpro.com/business/acquisition/arctic-wolf-to-acquire-rad-security-to-bolster-enterprise-ai-protection",
+    "title_fingerprint": [
+      "acquire",
+      "arctic",
+      "bolster",
+      "enterprise",
+      "protection",
+      "rad",
+      "security",
+      "wolf"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "segment": "SaaS (D2C)",
+    "source_title": "AI agent creator Pickle partners with Korean telcos, raises $73 mn from Altos, HSG - KED Global",
+    "source_url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202612230001",
+    "title_fingerprint": [
+      "agent",
+      "altos",
+      "creator",
+      "hsg",
+      "korean",
+      "partners",
+      "pickle",
+      "raise",
+      "telcos"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Abstract Security launches Agentic Detection and Response to stop cyberattacks run by AI agents - SiliconANGLE",
+    "source_url": "https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/",
+    "title_fingerprint": [
+      "abstract",
+      "agentic",
+      "agents",
+      "cyberattacks",
+      "detection",
+      "launch",
+      "response",
+      "run",
+      "security",
+      "stop"
+    ]
   }
 ]
