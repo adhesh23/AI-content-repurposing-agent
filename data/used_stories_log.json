@@ -6647,5 +6647,63 @@
       "security",
       "stop"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Freehands \u2013 Minimal harness unleashes frontier models via code modes",
+    "source_url": "https://github.com/zachgrayio/freehands",
+    "title_fingerprint": [
+      "freehands"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "segment": "SaaS (B2B)",
+    "source_title": "Coforge Launches Coforge Lexicon And Partners With Vobis ARC For Enterprise AI Security - Sahi",
+    "source_url": "https://www.sahi.com/news/coforge-introduces-coforge-lexicon-to-accelerate-banking-ai-deployment",
+    "title_fingerprint": [
+      "arc",
+      "coforge",
+      "enterprise",
+      "launch",
+      "lexicon",
+      "partners",
+      "security",
+      "vobis"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "segment": "SaaS (D2C)",
+    "source_title": "CollieTax Launches Bookkeeping and Tax Tools for Personal AI Agents - Akron Beacon Journal",
+    "source_url": "https://www.beaconjournal.com/press-release/story/276516/collietax-launches-bookkeeping-and-tax-tools-for-personal-ai-agents/",
+    "title_fingerprint": [
+      "agents",
+      "bookkeeping",
+      "collie",
+      "launch",
+      "personal",
+      "tax",
+      "tools"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "SenseTime Open-Sources SenseNova Decision 4B, a Lightweight Multimodal Decision and Grounding Model - Pandaily",
+    "source_url": "https://pandaily.com/sensetime-sensenova-decision-4b-multimodal-decision-grounding-model-open-source",
+    "title_fingerprint": [
+      "decision",
+      "grounding",
+      "lightweight",
+      "model",
+      "multimodal",
+      "nova",
+      "open",
+      "sense",
+      "sources",
+      "time"
+    ]
   }
 ]
