@@ -6705,5 +6705,71 @@
       "sources",
       "time"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "segment": "Deep Tech",
+    "source_title": "97% free, 17,000 agent actions and ~50k robots: Hugging Face CEO Cl\u00e9ment Delangue on the OpenAI hack, Nvidia's deal and open-source AI - Dealroom",
+    "source_url": "https://app.dealroom.co/news/note/97-free-17-000-agent-actions-and-50k-robots-hugging-face-ceo-clement-delangue-on-the-openai-hack-nvidia-s-deal-and-open-source-ai",
+    "title_fingerprint": [
+      "actions",
+      "agent",
+      "ceo",
+      "deal",
+      "delangue",
+      "face",
+      "free",
+      "hack",
+      "hugging",
+      "ment",
+      "nvidia",
+      "open",
+      "robots",
+      "source"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "segment": "SaaS (B2B)",
+    "source_title": "TestMu AI launches revocation assurance to test whether AI agents stop when their access is cut - ET Enterprise AI",
+    "source_url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/testmu-ai-launches-revocation-assurance-to-test-whether-ai-agents-stop-when-their-access-is-cut/136987828",
+    "title_fingerprint": [
+      "access",
+      "agents",
+      "assurance",
+      "cut",
+      "launch",
+      "revocation",
+      "stop",
+      "test",
+      "their",
+      "when",
+      "whether"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "segment": "SaaS (D2C)",
+    "source_title": "Ask HN: What should the true cost for AI stealing everyone's content be?",
+    "source_url": "https://news.ycombinator.com/item?id=51040177",
+    "title_fingerprint": [
+      "content",
+      "cost",
+      "everyone",
+      "should",
+      "stealing",
+      "true"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "12 Major Tech Launches of 2026: AI Agents, Ad Tools, and Hardware - DesignRush",
+    "source_url": "https://news.designrush.com/biggest-tech-ai-launches-2026",
+    "title_fingerprint": [
+      "agents",
+      "hardware",
+      "tools"
+    ]
   }
 ]
