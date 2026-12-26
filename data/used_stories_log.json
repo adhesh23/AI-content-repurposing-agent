@@ -6771,5 +6771,63 @@
       "hardware",
       "tools"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+    "source_url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+    "title_fingerprint": [
+      "device",
+      "wikipedia"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "segment": "SaaS (B2B)",
+    "source_title": "Olbrain Labs raises ~$295K pre-seed to build its enterprise \"Machine Brain - Dealroom",
+    "source_url": "https://app.dealroom.co/news/note/olbrain-labs-raises-295k-pre-seed-to-build-its-enterprise-machine-brain",
+    "title_fingerprint": [
+      "brain",
+      "build",
+      "enterprise",
+      "its",
+      "labs",
+      "machine",
+      "olbrain",
+      "pre",
+      "raise",
+      "seed"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "segment": "SaaS (D2C)",
+    "source_title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse - Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/technology/articles/meta-platforms-meta-shares-soared-161324539.html",
+    "title_fingerprint": [
+      "agent",
+      "following",
+      "launch",
+      "meta",
+      "muse",
+      "platforms",
+      "shares",
+      "soared"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD",
+    "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "title_fingerprint": [
+      "llms",
+      "multimodal",
+      "open",
+      "scaling",
+      "tepd",
+      "weight"
+    ]
   }
 ]
