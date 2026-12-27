@@ -6829,5 +6829,72 @@
       "tepd",
       "weight"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "segment": "Deep Tech",
+    "source_title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+    "source_url": "https://news.ycombinator.com/item?id=51050933",
+    "title_fingerprint": [
+      "bank",
+      "casting",
+      "center",
+      "data",
+      "doubt",
+      "energy",
+      "ipo",
+      "ohio",
+      "pauses",
+      "soft"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "segment": "SaaS (B2B)",
+    "source_title": "Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman - Koreabizwire",
+    "source_url": "http://koreabizwire.com/omantel-and-dyna-ai-sign-strategic-partnership-to-expand-enterprise-ai-solutions-in-oman/366006",
+    "title_fingerprint": [
+      "dyna",
+      "enterprise",
+      "expand",
+      "oman",
+      "omantel",
+      "partnership",
+      "sign",
+      "solutions",
+      "strategic"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: Icarus, a fast C/C++ IDE for Windows",
+    "source_url": "https://icarus-ide.com/",
+    "title_fingerprint": [
+      "fast",
+      "icarus",
+      "ide",
+      "windows"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Neuromorph Systems Launches COVENYX, an Agentic Commerce Platform Where AI Agents Hire Each Other - PRLog",
+    "source_url": "https://www.prlog.org/13192228-neuromorph-systems-launches-covenyx-an-agentic-commerce-platform-where-ai-agents-hire-each-other.html",
+    "title_fingerprint": [
+      "agentic",
+      "agents",
+      "commerce",
+      "covenyx",
+      "each",
+      "hire",
+      "launch",
+      "neuromorph",
+      "other",
+      "platform",
+      "systems",
+      "where"
+    ]
   }
 ]
