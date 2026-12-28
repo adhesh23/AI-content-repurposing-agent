@@ -6896,5 +6896,64 @@
       "systems",
       "where"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Yeufonic \u2013 Local AI music studio with an editable score (YuE2)",
+    "source_url": "https://github.com/yeufonic/yeufonic",
+    "title_fingerprint": [
+      "yeufonic"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "segment": "SaaS (B2B)",
+    "source_title": "Omantel partners with Dyna.Ai to expand enterprise AI services across Oman - Telecompaper",
+    "source_url": "https://www.telecompaper.com/news/omantel-partners-with-dynaai-to-expand-enterprise-ai-services-across-oman--1592948",
+    "title_fingerprint": [
+      "across",
+      "dyna",
+      "enterprise",
+      "expand",
+      "oman",
+      "omantel",
+      "partners",
+      "services"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "segment": "SaaS (D2C)",
+    "source_title": "Flova Launches Koda, an AI Video Editor for Creating Professional Visual Effects Without Opening After Effects - StreetInsider",
+    "source_url": "https://www.streetinsider.com/Globe+Newswire/Flova+Launches+Koda%2C+an+AI+Video+Editor+for+Creating+Professional+Visual+Effects+Without+Opening+After+Effects/27515019.html",
+    "title_fingerprint": [
+      "after",
+      "creating",
+      "editor",
+      "effects",
+      "flova",
+      "koda",
+      "launch",
+      "opening",
+      "professional",
+      "video",
+      "visual",
+      "without"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents - FF News",
+    "source_url": "https://ffnews.com/news/ant-group-open-sources-ling-3-3-flash-with-major-agentic-gains-and-up-to-2-75x-t-62cf47ed",
+    "title_fingerprint": [
+      "agents",
+      "benchmark",
+      "multimodal",
+      "new",
+      "open",
+      "source"
+    ]
   }
 ]
