@@ -6955,5 +6955,69 @@
       "open",
       "source"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Stem Fission, a new music source separation model",
+    "source_url": "https://github.com/facebookresearch/stem-fission",
+    "title_fingerprint": [
+      "fission",
+      "model",
+      "music",
+      "new",
+      "separation",
+      "source",
+      "stem"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "segment": "SaaS (B2B)",
+    "source_title": "Coforge launches agentic AI solution to accelerate insurance product, market rollouts - ET Enterprise AI",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeDVhQUtXY2M4QkpaYkVPWkpaMERVSEdfLUJYU0cwYXJHNVFhSE4yZGRHemI1eUxXdnc3WlJoOGktVDBVWklnbTNiZnlsZ0hkNmZscW9IWHJmc2V2dVQ2bFpNbVV4dTRUNml5TEpwWURhOGhPcjNBUWdlSzdDdG5ibXJZUlEzMTROekVDbkk2LTdsRXJmeHhrUU9iNk9lbDVEOUprSTF4QUprblc2VjBJS0gzZzBNUGwzNHI2S0l0TTdiOENiOHhyUlFJTUYtR0h3S0VGQ0hZSEtRbUdqSUQzNElMa1hCNU5NZ2duSG1MQdIB9AFBVV95cUxNa0tqT3hfMnNYUTFYbmVZR1lFQVhPY25VdllhNDVsZHp5QVMwVi1uOFBfYWMtRTB3QW5TYXVEMUNHRDZPenRLM3pKWDVCdHJtOUFfWi1uemVVbFQ4cHhLOFJtMDhHZGVZMzFmd2tHN1V1QUc0aFdoRC1jd3FhS2ctVThWbi0xc29RTFJIT3dFYmlKc1pCY29kbnBhMEYyakVGSXBVbVhqV2U0MEFPck9WcURUUWlDOXBzWnhEZ3Rid3B4bU5hYXVfSTdkaXJrX3Y3YXRid2VkQWFxaGJMVW5TQ0hiajdERDJsZEU4SVRlbThkbUVG?oc=5",
+    "title_fingerprint": [
+      "accelerate",
+      "agentic",
+      "coforge",
+      "insurance",
+      "launch",
+      "market",
+      "product",
+      "rollouts",
+      "solution"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: An open-source alternative to heyclicky",
+    "source_url": "https://github.com/rebalhassan/hamnava",
+    "title_fingerprint": [
+      "alternative",
+      "heyclicky",
+      "open",
+      "source"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "After 16 years in B2B sales, Indian founder launches Zodiem AI agents for live software demonstrations - openPR.com",
+    "source_url": "https://www.openpr.com/news/4725030/after-16-years-in-b2b-sales-indian-founder-launches-zodiem-ai",
+    "title_fingerprint": [
+      "after",
+      "agents",
+      "b2b",
+      "demonstrations",
+      "founder",
+      "indian",
+      "launch",
+      "live",
+      "sales",
+      "software",
+      "years",
+      "zodiem"
+    ]
   }
 ]
