@@ -7019,5 +7019,65 @@
       "years",
       "zodiem"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+    "source_url": "https://kantiai.com/",
+    "title_fingerprint": [
+      "kanti",
+      "tts"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "segment": "SaaS (B2B)",
+    "source_title": "Ascerta Raises $18 Million to Track Enterprise AI Agent Costs and Business Outcomes - Windows Forum",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0xQbUhPSkhUZlFidWNnOFlQUmpicmt2OVEtRVVOejhNVERPVUlkQW9lSmV5WVJGM0FHWC1uVHVvd1dhWWJONDFaQjRGeDZWMk9vQVdZV3paRHVaM2RKSlF4TDN2dEhIRUNmUmZDTV9naExSVVFDRGRNa0F1b3NVaXBCWURreVBzamc3SDk5bDl5cms1TzFpZ3YxT25wMy1zaGxQQURJRnl4OGxQQjdhMm9aV0JVQ2J1b0M0Ng?oc=5",
+    "title_fingerprint": [
+      "agent",
+      "ascerta",
+      "business",
+      "costs",
+      "enterprise",
+      "outcomes",
+      "raise",
+      "track"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "segment": "SaaS (D2C)",
+    "source_title": "Genon launches personal AI agent beta, plans February release - Chosunbiz",
+    "source_url": "https://biz.chosun.com/en/en-it/2026/12/30/KDME4BETOVAZ3KN644Y75Q5YHY/",
+    "title_fingerprint": [
+      "agent",
+      "beta",
+      "february",
+      "genon",
+      "launch",
+      "personal",
+      "plans",
+      "release"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "After Cybersecurity Gaps, RBI Raises Concerns Over Agentic AI Liability in Finance - Analytics India Magazine",
+    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3Vqa3BWenJDeFJENlM0T2I5TWxfWFRfYk1lNWRTLUxnQ0pyU1UwSHZfLVB3b1ZsQUhBS0hCWk9MelFPRllSQzF1NFhwUi1IU21iSmFGaXpNLWhrUnhJZ0tfWUFtYllBajNZVVU5NndUcm1fODJnVmhESGlXZml5YTFZbFY3UzB1YXJmV1hTV0NPa0hCNC1HMTBhN3luTTFFT1gwUGtpZkNHS2VGMDRCTm1BaGNacnBMRnNza3VCSThFYWNzWHc?oc=5",
+    "title_fingerprint": [
+      "after",
+      "agentic",
+      "concerns",
+      "cybersecurity",
+      "finance",
+      "gaps",
+      "liability",
+      "over",
+      "raise",
+      "rbi"
+    ]
   }
 ]
