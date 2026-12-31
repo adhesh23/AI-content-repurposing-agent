@@ -7079,5 +7079,62 @@
       "raise",
       "rbi"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "segment": "Deep Tech",
+    "source_title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
+    "source_url": "https://pasqualepillitteri.it/en/news/50990/agnes-3-1-pro-flash-open-weights",
+    "title_fingerprint": [
+      "agnes",
+      "base",
+      "gpu",
+      "launch",
+      "memory",
+      "open",
+      "pro",
+      "qwen",
+      "weights"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "segment": "SaaS (B2B)",
+    "source_title": "Abilytics Unveils Throughline, a Governance Framework for Enterprise AI Agents - Akron Beacon Journal",
+    "source_url": "https://www.beaconjournal.com/press-release/story/277732/abilytics-unveils-throughline-a-governance-framework-for-enterprise-ai-agents/",
+    "title_fingerprint": [
+      "abilytics",
+      "agents",
+      "enterprise",
+      "framework",
+      "governance",
+      "throughline",
+      "unveil"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "segment": "SaaS (D2C)",
+    "source_title": "Ask HN: Has your AI missed things People spotted easily?",
+    "source_url": "https://news.ycombinator.com/item?id=51127682",
+    "title_fingerprint": [
+      "easily",
+      "has",
+      "missed",
+      "people",
+      "spotted",
+      "things",
+      "your"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Show HN: Realdetector MCP \u2013 Reality check and injection firewall for AI agents",
+    "source_url": "https://realdetector.ai/agents",
+    "title_fingerprint": [
+      "mcp",
+      "realdetector"
+    ]
   }
 ]
