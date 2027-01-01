@@ -7136,5 +7136,56 @@
       "mcp",
       "realdetector"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "segment": "Deep Tech",
+    "source_title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
+    "source_url": "https://neargpu.com/",
+    "title_fingerprint": [
+      "code",
+      "gpus",
+      "local",
+      "models",
+      "open",
+      "remote",
+      "weights",
+      "your"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "segment": "SaaS (B2B)",
+    "source_title": "BrainCrew raises $1.88M Series A for enterprise AI agent platform - Dealroom",
+    "source_url": "https://app.dealroom.co/news/note/braincrew-raises-1-88m-series-a-for-enterprise-ai-agent-platform",
+    "title_fingerprint": [
+      "agent",
+      "brain",
+      "crew",
+      "enterprise",
+      "platform",
+      "raise",
+      "series"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "segment": "SaaS (D2C)",
+    "source_title": "Show HN: New Year's Bingo \u2013 make a bingo board of your goals for the year",
+    "source_url": "https://newyearsbingo.app/",
+    "title_fingerprint": [
+      "bingo",
+      "new",
+      "year"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing over Tailscale",
+    "source_url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "title_fingerprint": [
+      "strict"
+    ]
   }
 ]
