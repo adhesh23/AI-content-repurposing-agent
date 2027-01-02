@@ -7187,5 +7187,65 @@
     "title_fingerprint": [
       "strict"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "segment": "Deep Tech",
+    "source_title": "Show HN: Local Link \u2013 Portable AI Agents (MIT/Apache)",
+    "source_url": "https://www.local.link",
+    "title_fingerprint": [
+      "link",
+      "local"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "segment": "SaaS (B2B)",
+    "source_title": "Microsoft introduces MAI Cyber 2 Flash to cut AI-powered cybersecurity costs, expand vulnerability detection - ET Enterprise AI",
+    "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVE5vRlBRMFdTa216dUxiXzJrQkNEUnFvczdBaHpVM3JpVHdhXzc3LWRSMlY0NWxBbHBDN1JvWVRVNDlTZmtFV2ZwRHIwMk83Ykh4cXEwOXl5NXBKbkFuLXhRRlJ1cml1aWkxQWJSVmJSYXFtbE1vQTFCVDFvUXRvMzY1RzhMbWhEUUF5dTNaOWlIZkJ5ckxhcU95OFpLZk9kclNubTFRVEdaN2p5dlV4UkF0S3k4Q2VhZFozbzBkOVpWaVdrWEhkM1FjaEZoN2NKX0Rrd1VYSktMb0JrWUdmRk1NLTFIZEdyQW1GLXBpaDl1S21BNlpDTTdON0hBc3c1TzExbllYanVOYWpuU2NrQURBMNIBkwJBVV95cUxOVE5vRlBRMFdTa216dUxiXzJrQkNEUnFvczdBaHpVM3JpVHdhXzc3LWRSMlY0NWxBbHBDN1JvWVRVNDlTZmtFV2ZwRHIwMk83Ykh4cXEwOXl5NXBKbkFuLXhRRlJ1cml1aWkxQWJSVmJSYXFtbE1vQTFCVDFvUXRvMzY1RzhMbWhEUUF5dTNaOWlIZkJ5ckxhcU95OFpLZk9kclNubTFRVEdaN2p5dlV4UkF0S3k4Q2VhZFozbzBkOVpWaVdrWEhkM1FjaEZoN2NKX0Rrd1VYSktMb0JrWUdmRk1NLTFIZEdyQW1GLXBpaDl1S21BNlpDTTdON0hBc3c1TzExbllYanVOYWpuU2NrQURBMA?oc=5",
+    "title_fingerprint": [
+      "costs",
+      "cut",
+      "cyber",
+      "cybersecurity",
+      "detection",
+      "expand",
+      "flash",
+      "introduces",
+      "mai",
+      "microsoft",
+      "powered",
+      "vulnerability"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "segment": "SaaS (D2C)",
+    "source_title": "Levenza launches personal AI agents globally for the enterprise - WBOC TV",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM3pkT053VmpiemE0S1FqUU1Zdm9ucV9CRXp4OUVSVkN4ZVFsZUlsOGk3MThUeWFYbF9mNVZPdVhTdjVHNHJtNi1obDN3OXdSa1Z2TU1RWHNSanMyRGMtekR5a1VSZWdFMWZnUkxXdUd4cWtvS25yZ2VzZmJ6c0hkano5anlMYlJEcXd3N2wtTXhJSEJVcE5pMC1EUWhtM1ZYZTNBSVBfUXAwb2NRbUhMQ0hRcHRLVjBQclNOZF9ZSDJNTHNxdV9tdGZGM0g3bnNPUW9CNEEwNUhiMVV3ZW0yWDI0SjExdS1NNy0yWklQbWpESVRfLVY0Uw?oc=5",
+    "title_fingerprint": [
+      "agents",
+      "enterprise",
+      "globally",
+      "launch",
+      "levenza",
+      "personal"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "segment": "AI-native / Consumer Tech",
+    "source_title": "ProjectDiscovery's AI agents shipped a signed credential stealer in 3 hours",
+    "source_url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+    "title_fingerprint": [
+      "agents",
+      "credential",
+      "discovery",
+      "hours",
+      "project",
+      "shipped",
+      "signed",
+      "stealer"
+    ]
   }
 ]
